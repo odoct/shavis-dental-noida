@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shavi's Dental Care — Sector 75, Noida | Book Appointment</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #f3f7f6; color: #162422; line-height: 1.5; padding-bottom: 36px; }
+    .container { max-width: 480px; margin: 0 auto; background: #fff; min-height: 100vh; box-shadow: 0 4px 24px rgba(0,0,0,0.06); }
+    .hero { background: linear-gradient(135deg, #0d5c53, #137a6d); color: #fff; padding: 26px 20px 22px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px; }
+    .badge { display: inline-block; background: rgba(255,255,255,0.18); padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+    .hero h1 { font-size: 22px; font-weight: 700; line-height: 1.25; margin-bottom: 6px; }
+    .hero p { font-size: 14px; opacity: 0.92; margin-bottom: 12px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
+    .meta span { background: rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 8px; }
+    .section { padding: 18px 20px; }
+    .section-title { font-size: 16px; font-weight: 700; margin-bottom: 12px; color: #0d5c53; }
+    .card { background: #f8fbfa; border: 1px solid #e1ece9; border-radius: 16px; padding: 16px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin: 12px 0 6px; color: #2c3e3b; }
+    label:first-of-type { margin-top: 0; }
+    input, select { width: 100%; padding: 11px 12px; border: 1px solid #cfe0dc; border-radius: 10px; font-size: 14px; background: #fff; }
+    .slots { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+    .slot-btn { padding: 10px; border: 1px solid #cfe0dc; border-radius: 10px; background: #fff; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .slot-btn.active { background: #0d5c53; color: #fff; border-color: #0d5c53; }
+    .cta-btn { width: 100%; margin-top: 16px; padding: 14px; border: none; border-radius: 12px; background: #25D366; color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; }
+    .call-link { display: block; text-align: center; margin-top: 10px; font-size: 13px; color: #0d5c53; font-weight: 600; text-decoration: none; }
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .service-item { background: #f8fbfa; border: 1px solid #e1ece9; border-radius: 12px; padding: 12px; font-size: 13px; font-weight: 600; }
+    .review { background: #f8fbfa; border: 1px solid #e1ece9; border-radius: 12px; padding: 13px; margin-bottom: 10px; font-size: 13px; }
+    .stars { color: #f59e0b; margin-bottom: 4px; }
+    .footer { padding: 16px 20px; font-size: 12px; color: #526662; border-top: 1px solid #e6efed; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <div class="badge">⭐ 4.8 Rated • 255 Google Reviews</div>
+      <h1>Shavi's Dental Care</h1>
+      <p>Gentle, painless dental treatments by Dr. Shavi & team at Panchsheel Pratishtha Market, Sector 75, Noida.</p>
+      <div class="meta">
+        <span>⏰ Tue–Sun: 10 AM – 8:30 PM</span>
+        <span>📍 Sector 75, Noida</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">Book Appointment on WhatsApp</div>
+      <div class="card">
+        <label for="name">Patient Name</label>
+        <input type="text" id="name" placeholder="Enter your name" />
+
+        <label for="treatment">Select Treatment</label>
+        <select id="treatment">
+          <option value="Root Canal & Crown/Capping">Root Canal & Crown/Capping</option>
+          <option value="Wisdom Tooth Extraction">Wisdom Tooth Extraction</option>
+          <option value="Teeth Cleaning & Scaling">Teeth Cleaning & Scaling</option>
+          <option value="Teeth Gap Filling">Teeth Gap Filling</option>
+          <option value="General Dental Checkup">General Dental Checkup</option>
+        </select>
+
+        <label for="date">Preferred Date</label>
+        <input type="date" id="date" />
+
+        <label>Preferred Time Slot</label>
+        <div class="slots">
+          <button type="button" class="slot-btn active" data-slot="10:00 AM - 1:00 PM">10:00 AM - 1:00 PM</button>
+          <button type="button" class="slot-btn" data-slot="1:00 PM - 4:00 PM">1:00 PM - 4:00 PM</button>
+          <button type="button" class="slot-btn" data-slot="4:00 PM - 6:30 PM">4:00 PM - 6:30 PM</button>
+          <button type="button" class="slot-btn" data-slot="6:30 PM - 8:30 PM">6:30 PM - 8:30 PM</button>
+        </div>
+
+        <button type="button" class="cta-btn" onclick="bookWA()">Confirm Slot on WhatsApp</button>
+        <a class="call-link" href="tel:+918847333359">Or Call Directly: 088473 33359</a>
+      </div>
+    </div>
+
+    <div class="section" style="padding-top:0;">
+      <div class="section-title">Key Treatments</div>
+      <div class="services">
+        <div class="service-item">🦷 Painless RCT & Caps</div>
+        <div class="service-item">✨ Wisdom Tooth Removal</div>
+        <div class="service-item">🪥 Cleaning & Scaling</div>
+        <div class="service-item">😁 Teeth Gap Filling</div>
+      </div>
+    </div>
+
+    <div class="section" style="padding-top:0;">
+      <div class="section-title">What Patients Say</div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        "Got my teeth cleaning done... the process was completely painless. Dr. Shavi is very gentle in her approach."
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        "Got scaling, wisdom tooth extraction, root canal and crown done efficiently. Fully satisfied with Dr. Amritanshu's work."
+      </div>
+    </div>
+
+    <div class="footer">
+      <strong>Address:</strong> Shop 19, Panchsheel Pratishtha Market, Sector 75, Noida, UP 201316<br /><br />
+      <strong>Hours:</strong> Tue–Sun 10:00 AM – 8:30 PM (Monday Closed)
+    </div>
+  </div>
+
+  <script>
+    const d = document.getElementById("date");
+    const today = new Date().toISOString().split("T")[0];
+    d.value = today; d.min = today;
+    let slot = "10:00 AM - 1:00 PM";
+    document.querySelectorAll(".slot-btn").forEach(b => {
+      b.addEventListener("click", () => {
+        document.querySelectorAll(".slot-btn").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        slot = b.dataset.slot;
+      });
+    });
+    function bookWA() {
+      const n = document.getElementById("name").value.trim() || "Patient";
+      const t = document.getElementById("treatment").value;
+      const dt = d.value || "Today";
+      const msg = "Hi Dr. Shavi (Shavi's Dental Care), I'd like to book an appointment.\nName: " + n + "\nTreatment: " + t + "\nDate: " + dt + "\nSlot: " + slot;
+      window.open("https://wa.me/918847333359?text=" + encodeURIComponent(msg), "_blank");
+    }
+  </script>
+</body>
+</html>
